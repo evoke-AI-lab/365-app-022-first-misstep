@@ -1,14 +1,33 @@
 {
-  "slug": "demo",
-  "name": { "zh-HK": "示範 App", "en": "Demo app" },
-  "tagline": { "zh-HK": "輸入一段文字，AI 逐字回應", "en": "Type something and the AI answers as it writes" },
-  "description": { "zh-HK": "365 App 範本的示範頁。", "en": "The demo page of the 365 app template." },
-  "audiences": ["teacher"],
-  "subjects": ["cross"],
-  "levels": ["primary", "secondary"],
-  "usesAi": true,
+  "slug": "first-misstep",
+  "name": {
+    "zh-HK": "數學故事導演室",
+    "en": "Math Story Studio"
+  },
+  "tagline": {
+    "zh-HK": "同樣是「多 3 張」，為甚麼一次要減，一次要加？",
+    "en": "How can “3 more” mean subtract in one story and add in another?"
+  },
+  "description": {
+    "zh-HK": "把文字題拍成短片。親手移動道具、逐一配對、畫出線段，再用自己的分鏡和算式解釋答案。",
+    "en": "Animate a word problem. Move objects, match them in pairs and switch to bars. Use your own storyboard and equation to explain what happened."
+  },
+  "audiences": [
+    "teacher",
+    "student"
+  ],
+  "subjects": [
+    "maths"
+  ],
+  "levels": [
+    "primary"
+  ],
+  "usesAi": false,
   "licence": "MIT",
-  "repoUrl": "https://github.com/evoke-AI-lab/365-app-template",
-  "author": "StarlingMind",
-  "screenshots": []
+  "repoUrl": "https://github.com/evoke-AI-lab/365-app-022-first-misstep",
+  "author": "DD365",
+  "screenshots": [
+    "https://raw.githubusercontent.com/evoke-AI-lab/365-app-022-first-misstep/main/catalogue/preview.webp"
+  ],
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-022-first-misstep/main/catalogue/icon.png"
 }
