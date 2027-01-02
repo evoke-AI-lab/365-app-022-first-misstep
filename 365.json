@@ -29,5 +29,43 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-022-first-misstep/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-022-first-misstep/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-022-first-misstep/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "文字題",
+        "加減法",
+        "比較",
+        "線段圖",
+        "配對",
+        "分鏡",
+        "數學推理"
+      ],
+      "en": [
+        "word problems",
+        "comparison",
+        "addition",
+        "subtraction",
+        "bar models",
+        "matching",
+        "storyboards"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "寫出「小晴比阿樂多 3 張卡」。先給小晴的數量，請學生移動道具逐一配對，用線段圖標出多出的三張。請同伴指出哪一段是未知數，再寫算式。\n\n把已知數量改為阿樂的卡數，保留原來的比較句。把兩個版本的分鏡並排，請學生解釋為何運算改變了。",
+      "en": "Write “Sunny has three more cards than Lok.” Give Sunny’s total first. Pair objects, then mark the three extras on a bar model. Identify the unknown bar before writing an equation.\n\nGive Lok’s total instead and keep the comparison sentence unchanged. Put the two storyboards together and ask why the operation changed."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "看到「多」字，如何決定用加法還是減法？",
+          "en": "How should pupils choose an operation when they see “more”?"
+        },
+        "answer": {
+          "zh-HK": "先指認較長的一段，再找出已知的數。求較短一段時，從長的一段拿走相差的部分。求較長一段時，把相差的部分加回去。",
+          "en": "Identify the longer bar and the known quantity. To find the shorter bar, take the difference from the longer one. To find the longer bar, add the difference to the shorter one."
+        }
+      }
+    ]
+  }
 }
